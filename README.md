@@ -4,6 +4,7 @@
 [![PyPI downloads](https://img.shields.io/pypi/dm/streamlit-keyup.svg)](https://pypistats.org/packages/streamlit-keyup)
 [![GitHub](https://img.shields.io/github/license/blackary/streamlit-keyup.svg)](LICENSE)
 [![Code style: Black](https://img.shields.io/badge/code%20style-Black-000000.svg)](https://github.com/psf/black)
+[![Try it live](https://repospin.dev/badge.svg)](https://repospin.dev/r/blackary/streamlit-keyup)
 
 If you're collecting text input from your users in your streamlit app, `st.text_input` works well -- as long as you're happy with
 waiting to get the response when they're finished typing.
